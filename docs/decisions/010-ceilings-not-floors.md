@@ -8,7 +8,7 @@ The vault notebooks passed every gate and still read badly. Three defects were m
 
 - 29 of 43 sentences that introduce a bold term ran over 28 words, because `score.py` required the
   definition in the same sentence, so the glossary text was pasted in as an appositive.
-- 18 currency figures, such as `$0.0000479`, could not be said on a screencast.
+- 18 currency figures, such as `$0.0000479`, cannot be said on a screencast.
 - 23 of 126 steps opened with no word connecting them to the step before.
 
 `voice.md` says to introduce a term by contrast, problem first. The gate forbade that. And
@@ -17,7 +17,7 @@ The vault notebooks passed every gate and still read badly. Three defects were m
 
 ## Decision
 
-- The glossary definition may sit in the first-use sentence or the one right after it.
+- The glossary definition can sit in the first-use sentence or the one right after it.
 - The mean-sentence floor and the short-sentence share are removed. Two fragments in a row still
   fail, and a single short beat after an explanation is allowed.
 - `score.py` enforces 28 words a sentence and 4 sentences a paragraph, read from `config/banned.yml`.

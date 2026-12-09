@@ -3,7 +3,7 @@
 One course in one notebook: `01-verify-agent-sign-in-with-pyjwt.ipynb`.
 
 Northwind Payroll runs an HR assistant agent. When an employee asks for a payslip, the agent calls the
-payroll service for that employee and carries a signed token that says who is asking and what it may
+payroll service for that employee and carries a signed token that says who is asking and what it can
 do. Without a check, the payroll service believes any signed token it receives, so a token made for
 the payslip service can reach the bank-details service, and an expired token still gets an answer.
 

@@ -5,9 +5,9 @@ Status: accepted
 
 ## The question
 
-The plan named one risk above all others: CrewAI pins hard, and might not sit beside LangGraph and
-Pydantic AI in a single environment. If it did not, vault 5 would lose its CrewAI contrast and the
-plan would change.
+The plan named one risk above all others: CrewAI pins hard, and it risks not sitting beside LangGraph and
+Pydantic AI in a single environment. If it did not, vault 5 loses its CrewAI contrast and the
+plan changes.
 
 ## What was actually run
 

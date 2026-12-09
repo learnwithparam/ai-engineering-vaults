@@ -6,7 +6,7 @@ Status: accepted, supersedes the count in 003
 ## What three trim passes established
 
 Vault 1 was written to seven beats and trimmed three times. It measured 37.3, then 35.3 minutes
-against a 30 minute budget. Prose trimming had clearly stopped paying: the remaining time is code,
+against a 30 minute budget. Prose trimming had stopped paying: the remaining time is code,
 and the code is the lesson.
 
 The arithmetic is stable. Four sub-modules at this depth is 35 minutes. Three is 27.

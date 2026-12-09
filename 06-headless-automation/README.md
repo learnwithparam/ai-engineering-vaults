@@ -4,7 +4,7 @@ One course in one notebook: `01-audit-sql-in-a-ci-pipeline.ipynb`.
 
 You build the SQL audit a CI pipeline runs on every pull request. A script sends the changed code to
 a model with nobody watching, the model reviews every SQL query in it, and the pipeline blocks the
-merge when the model finds a query an attacker could abuse.
+merge when the model finds a query an attacker can abuse.
 
 The notebook starts with a reply the pipeline cannot parse, then grows it one step at a time into an
 audit whose report is locked to a JSON schema, whose tools are limited to reading by an allowlist,

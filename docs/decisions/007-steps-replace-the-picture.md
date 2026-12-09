@@ -26,13 +26,13 @@ what this step added.
 ## How it is enforced
 
 The step rules are a hard dimension in `score.py`, like domain spread and the recording budget. The
-weighted average would otherwise let a one-picture notebook lose about two points and still pass 95.
+weighted average otherwise lets a one-picture notebook lose about two points and still pass 95.
 `check_diagrams.py` rejects a directive naming a missing node, a node never lit, and any SVG that no
 source renders or no notebook shows. `check_gates.py` plants each of those and asserts the gate names
 it.
 
 The recording model gains `seconds_per_step_frame`, because narrating a frame takes real time.
-Without it, cutting prose would push the shortest vault toward the 20 minute floor.
+Without it, cutting prose pushes the shortest vault toward the 20 minute floor.
 
 ## The rollout
 

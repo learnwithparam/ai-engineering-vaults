@@ -43,7 +43,7 @@ list items into their own blocks.
 | Vault 1 notebook 02, rejected | 52 | 8.6 | 24% | 2 |
 | Vault 1 notebook 03, rejected | 49 | 9.4 | 21% | 2 |
 
-So the floor is a mean of 12 words, and at most 15% of sentences may be under 6 words.
+So the floor is a mean of 12 words, and at most 15% of sentences can be under 6 words.
 
 Flesch reading ease was measured and dropped. The examples score 29.9 because they are dense with
 API vocabulary, and the rejected notebooks score about 77, so the measure rewards the wrong one.

@@ -25,14 +25,14 @@ has.
 | Closing | `## Concepts`: a table of the concept, where it lives in the code, and what it does | missing |
 
 Every SVG is written at the size that fits 900 by 700 pixels, so it fits a laptop window in VS
-Code, GitHub and Colab, which load no stylesheet. A frame whose labels would fall under 11px at that
+Code, GitHub and Colab, which load no stylesheet. A frame whose labels can fall under 11px at that
 size fails. `check-diagrams` asserts the declared size and the label size of every SVG, and
 `check-theme` fails if `custom.css` and `diagrams/theme.json` give the box different widths.
 
 ## Writing
 
-Plain technical English, in the register of a good tutorial. A reader should follow it without
-fatigue, and the author should be able to read it aloud on a screencast without stumbling.
+Plain technical English, in the register of a good tutorial. A reader must follow it without
+fatigue, and the author must be able to read it aloud on a screencast without stumbling.
 
 | Rule | Limit |
 |---|---|
@@ -48,7 +48,7 @@ fatigue, and the author should be able to read it aloud on a screencast without 
 | Terms in `config/glossary.yml` | explained in the sentence that first uses them or the one after |
 
 The two ceilings come from `house-rules.md` Rule 11 and are copied into `config/banned.yml` by
-`house_rules.py --vendor`; `check-prose` fails when the copy drifts. There is no floor and no target
+`house_rules.py --vendor`. `check-prose` fails when the copy drifts. There is no floor and no target
 average, and no cap on the words in a notebook. Say what the step needs, in full sentences, and stop.
 
 ## Code
@@ -78,7 +78,7 @@ No price, context length, cache minimum, TTL, discount ratio or token limit is e
 prose or code as a literal. Those are provider facts that differ per model and change without notice.
 
 Notebooks read `provider-truth.json`, written by `make probe` from the live API. A number that
-appears in a lesson must have been printed by a real response.
+appears in a lesson must be printed by a real response.
 
 `check-prose` carries the known-wrong constants as banned literals, because the source material this
 course was built from teaches a different provider's numbers.

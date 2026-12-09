@@ -1,6 +1,6 @@
 # Authoring a vault
 
-Read `docs/CONTRACT.md` first. This is the recipe; the contract is the law.
+Read `docs/CONTRACT.md` first. This is the recipe. The contract is the law.
 
 Vault 1 is the worked reference. Read its notebook, `01-build-an-agent-runtime.ipynb`, before
 writing anything.
@@ -11,7 +11,7 @@ writing anything.
 
 Before writing a step that shows something breaking, run it against the real API and read the
 output. If it does not fail, or fails differently than expected, the step changes to match reality.
-Every number in a lesson must have been printed by a real response.
+Every number in a lesson must be printed by a real response.
 
 ## How to write it
 
@@ -33,7 +33,7 @@ watching you build it.
 - **Use the plain technical word.** Write "the call timed out", not "the timeout is honest".
 - **Introduce a term by contrast.** Show the problem first, then bold the term and define it in that
   sentence or the next. "Asking for a shape in words is only a request. **tool_choice** names the one
-  tool the model may answer through." A definition pasted into the middle of a sentence pushes the
+  tool the model can answer through." A definition pasted into the middle of a sentence pushes the
   verb away from its object.
 - **Hand over between steps by repeating the noun.** A step opens on the noun the last step ended on,
   not on "however" or "next".

@@ -14,7 +14,7 @@ Measured from the live DOM at the same time:
 | Code font | JetBrains Mono, falling back to SF Mono and Menlo |
 | Code size | 16px |
 
-Notification popups are disabled in the repo's settings, because Jupyter's news prompt would
-otherwise appear in the corner of a recording.
+Notification popups are disabled in the repo's settings, because Jupyter's news prompt otherwise
+appears in the corner of a recording.
 
 Refresh this after any change to `.jupyter/custom/custom.css`.

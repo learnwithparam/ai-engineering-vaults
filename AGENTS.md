@@ -20,7 +20,7 @@ make test
 All targets: `help`, `setup`, `install`, `dev`, `run`, `probe`, `score`, `check`, `test`,
 `test-live`, `record`, `diagrams`, `clean`, and the eight `check-*` gates.
 
-Python project (`pyproject.toml`). Use the repo's own virtualenv; never install into the system
+Python project (`pyproject.toml`). Use the repo's own virtualenv. Never install into the system
 interpreter.
 
 ## Rules
@@ -28,7 +28,7 @@ interpreter.
 - **Never break the first-run path.** A learner hitting an error in step one abandons the workshop.
   If you change setup, run it from a clean clone before calling it done.
 - **Explanations belong in the README and in notebook prose**, not in long code comments. The code is
-  the lesson; it should read as the clearest version of the idea.
+  the lesson. It must read as the clearest version of the idea.
 - **No em dashes** in prose. `check-prose` fails the build on one.
 - **Pin what you can.** `uv.lock` is committed.
 
